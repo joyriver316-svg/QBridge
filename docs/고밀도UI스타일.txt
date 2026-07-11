@@ -1,0 +1,35 @@
+1. 디자인 컨셉 및 방향
+핵심 키워드: 전문성(Professional), 데이터 중심(Data-centric), 확장성(Scalable), 고대비(High Contrast).
+
+디자인 스타일: * B2B SaaS 스타일: 불필요한 장식을 배제하고 정보 전달에 최적화된 깔끔한 인터페이스.
+
+컴팩트한 레이아웃: 한 화면에 많은 데이터 정보를 담을 수 있도록 여백(Gutter)을 전략적으로 좁게 사용.
+
+시스템 폰트: 가독성이 높은 Sans-serif 계열 폰트 사용 (예: Inter, Roboto, Pretendard).
+
+2. 주요 UI 구성 요소 (Components)
+LNB (Left Navigation Bar): 다크 모드 기반의 아이콘 중심 사이드바. 축소/확장 기능 포함.
+
+Global Search & Filter: 상단에 위치한 강력한 필터링 바 (Input, Tag, Dropdown 형태).
+
+Data Visualization: * Time-series Chart: 시간 흐름에 따른 데이터 변화를 보여주는 선형 그래프.
+
+Status Indicators: Error(빨강), Warning(주황), Info(파랑) 등 상태를 직관적으로 알 수 있는 컬러 시스템.
+
+Data Table: 로그 데이터를 나열하는 고밀도 테이블 (정렬, 필터, 확장 기능 포함).
+
+3. 기능적 요구사항 (UX)
+계층 구조(Hierarchy): 수많은 데이터 중 핵심 지표(Key Metrics)가 가장 먼저 눈에 띄도록 시각적 우선순위 설정.
+
+반응형 대응: 다양한 모니터 해상도(특히 와이드 모니터)에서도 차트가 깨지지 않는 그리드 시스템.
+
+상호작용: 그래프 위 마우스 오버 시 툴팁(Tooltip) 표시, 클릭 시 상세 로그로 연결되는 드릴다운(Drill-down) 경험.
+
+항목,사양
+메인 컬러,Deep Navy (#1D1D2B) 또는 Slate Grey 계열 (신뢰감 부여)
+포인트 컬러,"Vivid Blue (핵심 버튼), Red/Amber/Green (상태 표시용)"
+배경,연한 회색(#F5F7FA) 또는 완전 화이트 배경과 다크 사이드바의 조합
+아이콘,Line 형태의 심플하고 얇은 아이콘 셋 (2px stroke 권장)
+
+💡 안티그라비티에 요청 시 팁
+이 이미지를 전달하시면서 **"데이터독(Datadog)이나 뉴렐릭(New Relic) 같은 엔터프라이즈급 모니터링 솔루션의 '고밀도(High-density) UI' 스타일로 디자인해 주세요"**라고 말씀하시면 커뮤니케이션이 훨씬 빨라집니다.
